@@ -1,1 +1,14 @@
-export class UpdateUserDto {}
+import { IsEmail, IsNotEmpty, IsString } from 'class-validator';
+
+export class CreateUserDto {
+  @IsString({ message: 'Nome precisa ser uma string' })
+  @IsNotEmpty({ message: 'Nome não pode estar vazia' })
+  name: string;
+
+  @IsEmail({}, { message: 'Email inválido' })
+  email: string;
+
+  @IsString({ message: 'Senha precisa ser uma string' })
+  @IsNotEmpty({ message: 'Senha não pode estar vazia' })
+  password: string;
+}

@@ -15,3 +15,14 @@ Content-Type: application/json
 ### Read one user
 # @name readOneUser
 GET {{baseUrl}}/user/123
+
+### Auth login
+# @name createUser
+POST {{baseUrl}}/user
+Content-Type: application/json
+
+{
+  "name": "Davi",
+  "email": "user@email.com",
+  "password": "123456"
+}
